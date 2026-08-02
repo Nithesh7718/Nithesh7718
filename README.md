@@ -8,9 +8,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=Hi%2C%20I'm%20Nithesh.B.S!&fontSize=50&animation=scaleIn" width="100%" />
 
-### Full‑Stack Developer (MERN) | Problem Solver | Java & C Enthusiast  
+### Full‑Stack Developer (MERN) | Problem Solver | Crafting Efficient Web Applications  
 
-[LinkedIn](<a target="_blank" href="https://www.linkedin.com/in/nithesh-b-s">Example Site</a>) • [GitHub](<a target="_blank" href="https://github.com/Nithesh7718">Example Site</a>) • [LeetCode](<a target="_blank" href="https://leetcode.com/u/ygM6Av1Cro/">Example Site</a>) • [HackerRank](<a target="_blank" href="https://www.hackerrank.com/profile/bsnithesh7718">Example Site</a>)
+<a target="_blank" href="https://www.linkedin.com/in/nithesh-b-s">LinkedIn</a> • <a target="_blank" href="https://github.com/Nithesh7718">GitHub</a> • <a target="_blank" href="https://leetcode.com/u/ygM6Av1Cro/">LeetCode</a> • <a target="_blank" href="https://www.hackerrank.com/profile/bsnithesh7718">HackerRank</a>
 
 </div>
 
@@ -25,39 +25,47 @@
 
 ---
 
-## 🧰 Tech Stack
+## 🛠️ Tech Stack
 
-<p align="center">
+### Frontend
+<p align="left">
   <img src="https://img.shields.io/badge/HTML5-ED6F22?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+</p>
+
+### Backend & Logic
+<p align="left">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+</p>
+
+### Databases
+<p align="left">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+</p>
+
+### Tools & OS
+<p align="left">
+  <img src="https://img.shields.io/badge/MS%20Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white" alt="MS Office" />
+  <img src="https://img.shields.io/badge/Google%20Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Workspace" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white">
 </p>
 
 ---
-<!--
+
 ## 📦 Featured Projects
+- **Terminal Paradox** – Full Stack Coding Competition Web App with Auth, role‑based access & API integrations.  
+  [`Repo`](https://github.com/Nithesh7718/THE-TERMINAL-PARADOX) <!--• [`Live`](https://your-ecommerce-demo.vercel.app)-->
 
-> Replace these with your actual best repos and add live/demo links where possible.
+- **WebEdx (MERN)** – Interactive Learning Management System with freeCodeCamp-Style Coding Challenges.  
+  [`Repo`](https://github.com/EE-IT-B-batch1/WebEDX) <!--• [`Live`](https://your-taskapp-demo.vercel.app)-->
 
-- **E‑Commerce Platform (MERN)** – Full‑stack store with auth, product catalog, cart, and payment integration.  
-  [`Repo`](https://github.com/Nithesh7718/your-ecommerce-repo) • [`Live`](https://your-ecommerce-demo.vercel.app)
-
-- **Task Management App** – React + Node REST API with JWT auth, role‑based access, and MySQL/Mongo persistence.  
-  [`Repo`](https://github.com/Nithesh7718/your-taskapp-repo) • [`Live`](https://your-taskapp-demo.vercel.app)
-
-- **Real‑Time Chat** – WebSocket‑based chat using Node/Express backend and React frontend with rooms and presence.  
-  [`Repo`](https://github.com/Nithesh7718/your-chat-repo) • [`Live`](https://your-chat-demo.vercel.app)
-
-- **Portfolio / Personal Site** – Responsive portfolio built with React, showcasing projects and skills.  
-  [`Repo`](https://github.com/Nithesh7718/your-portfolio-repo) • [`Live`](https://your-portfolio.vercel.app)
--->
 ---
 <!--
 ## 📈 GitHub Stats
