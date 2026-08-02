@@ -10,7 +10,7 @@
 
 ### Full‑Stack Developer (MERN) | Problem Solver | Java & C Enthusiast  
 
-[LinkedIn](https://www.linkedin.com/in/nithesh-b-s) • [GitHub](https://github.com/Nithesh7718) • [LeetCode](https://leetcode.com/u/ygM6Av1Cro/) • [HackerRank](https://www.hackerrank.com/profile/bsnithesh7718)
+[LinkedIn](<a target="_blank" href="https://www.linkedin.com/in/nithesh-b-s">Example Site</a>) • [GitHub](<a target="_blank" href="https://github.com/Nithesh7718">Example Site</a>) • [LeetCode](<a target="_blank" href="https://leetcode.com/u/ygM6Av1Cro/">Example Site</a>) • [HackerRank](<a target="_blank" href="https://www.hackerrank.com/profile/bsnithesh7718">Example Site</a>)
 
 </div>
 
