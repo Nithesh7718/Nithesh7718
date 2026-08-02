@@ -6,7 +6,8 @@
 <!-- Optional: Simple header banner (text-based, no image required) -->
 <div align="center">
 
-# Nithesh B S  
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=Hi%2C%20I'm%20Nithesh.B.S!&fontSize=50&animation=scaleIn" width="100%" />
+
 ### Full‑Stack Developer (MERN) | Problem Solver | Java & C Enthusiast  
 
 [LinkedIn](https://www.linkedin.com/in/nithesh-b-s) • [GitHub](https://github.com/Nithesh7718) • [LeetCode](https://leetcode.com/u/ygM6Av1Cro/) • [HackerRank](https://www.hackerrank.com/profile/bsnithesh7718)
@@ -40,7 +41,7 @@
 </p>
 
 ---
-
+<!--
 ## 📦 Featured Projects
 
 > Replace these with your actual best repos and add live/demo links where possible.
@@ -56,9 +57,9 @@
 
 - **Portfolio / Personal Site** – Responsive portfolio built with React, showcasing projects and skills.  
   [`Repo`](https://github.com/Nithesh7718/your-portfolio-repo) • [`Live`](https://your-portfolio.vercel.app)
-
+-->
 ---
-
+<!--
 ## 📈 GitHub Stats
 
 <p align="center">
@@ -73,7 +74,7 @@
 </p>
 
 > If streak stats don’t load immediately, refresh your profile after a few minutes. [6]
-
+-->
 ---
 
 ## 🏆 Highlights
@@ -96,3 +97,4 @@
 <p align="center" style="opacity:0.7; font-size:0.9em;">
   Thanks for visiting my profile! 🙌
 </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient&section=footer" width="100%" />
