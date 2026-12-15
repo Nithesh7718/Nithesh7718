@@ -49,6 +49,13 @@ A MERN-based learning management system featuring interactive, freeCodeCamp-styl
 ![Education](https://img.shields.io/badge/Focus-E--Learning-0A66C2?style=flat-square)
 ![Coding](https://img.shields.io/badge/Focus-Coding%20Challenges-F7DF1E?style=flat-square)
 
+<div align="center">
+
+[![Terminal Paradox](https://github-readme-stats.vercel.app/api/pin/?username=Nithesh7718&repo=THE-TERMINAL-PARADOX&theme=tokyonight&hide_border=true)](https://github.com/Nithesh7718/THE-TERMINAL-PARADOX)
+[![WebEdx](https://github-readme-stats.vercel.app/api/pin/?username=EE-IT-B-batch1&repo=WebEDX&theme=tokyonight&hide_border=true)](https://github.com/EE-IT-B-batch1/WebEDX)
+
+</div>
+
 ## 🛠️ Technology stack
 
 ### Languages
@@ -87,6 +94,22 @@ A MERN-based learning management system featuring interactive, freeCodeCamp-styl
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nithesh7718&layout=compact&theme=tokyonight&hide_border=true)
 
 ![Nithesh's GitHub streak](https://streak-stats.demolab.com?user=Nithesh7718&theme=tokyonight&hide_border=true)
+
+</div>
+
+## 🏆 GitHub achievements
+
+<div align="center">
+
+[![Nithesh's GitHub trophies](https://github-profile-trophy.vercel.app/?username=Nithesh7718&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
+
+## 📈 Contribution activity
+
+<div align="center">
+
+![Nithesh's activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Nithesh7718&theme=tokyo-night&hide_border=true&area=true)
 
 </div>
 
