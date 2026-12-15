@@ -1,108 +1,89 @@
-<!--
-  Tip: Replace project titles/descriptions with your actual best repos.
-  Keep each project to 1–2 lines for clarity.
--->
+<!-- Profile README for Nithesh7718 -->
 
-<!-- Optional: Simple header banner (text-based, no image required) -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=Hi%2C%20I'm%20Nithesh.B.S!&fontSize=50&animation=scaleIn" width="100%" />
+# Hi, I'm Nithesh B. S. 👋
 
-### Full‑Stack Developer (MERN) | Problem Solver | Crafting Efficient Web Applications  
+### Full-Stack Developer · MERN Stack · Problem Solver
 
-<a target="_blank" href="https://www.linkedin.com/in/nithesh-b-s">LinkedIn</a> • <a target="_blank" href="https://github.com/Nithesh7718">GitHub</a> • <a target="_blank" href="https://leetcode.com/u/ygM6Av1Cro/">LeetCode</a> • <a target="_blank" href="https://www.hackerrank.com/profile/bsnithesh7718">HackerRank</a>
+[![GitHub followers](https://img.shields.io/github/followers/Nithesh7718?label=Followers&style=for-the-badge&logo=github)](https://github.com/Nithesh7718)
+[![Profile views](https://komarev.com/ghpvc/?username=Nithesh7718&style=for-the-badge&color=blueviolet)](https://github.com/Nithesh7718)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nithesh-b-s)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## About me
 
-- 🔭 Building **full‑stack web apps** with **MongoDB, Express, React, Node.js**.
-- 💻 Strong fundamentals in **Core Java**, **C**, and **MySQL**; active on **LeetCode** & **HackerRank**.
-- 📚 Exploring **system design**, **API architecture**, and **performance optimization**.
-- 📩 Open to **internships** and **full‑time roles** in **software/full‑stack development**.
+- 🔭 Building full-stack applications with **MongoDB, Express, React, and Node.js**.
+- 🧠 Strengthening my foundations in **DSA, Core Java, C, and SQL**.
+- 🏗️ Learning more about **system design, API architecture, and performance**.
+- 🎯 Open to internships and full-time opportunities in software and full-stack development.
 
----
+## My workflow
 
-## 🛠️ Tech Stack
+**Plan → Design → Develop → Test → Maintain**
+
+I enjoy turning ideas into practical products: understanding the problem, designing a clean solution, developing it iteratively, and maintaining it for long-term reliability.
+
+## Tech stack
+
+### Languages
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### Frontend
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-ED6F22?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-</p>
 
-### Backend & Logic
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-### Databases
-<p align="left">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-</p>
+### Backend and databases
 
-### Tools & OS
-<p align="left">
-  <img src="https://img.shields.io/badge/MS%20Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white" alt="MS Office" />
-  <img src="https://img.shields.io/badge/Google%20Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Workspace" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white">
-</p>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
----
+### Tools
 
-## 📦 Featured Projects
-- **Terminal Paradox** – Full Stack Coding Competition Web App with Auth, role‑based access & API integrations.  
-  [`Repo`](https://github.com/Nithesh7718/THE-TERMINAL-PARADOX) <!--• [`Live`](https://your-ecommerce-demo.vercel.app)-->
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
-- **WebEdx (MERN)** – Interactive Learning Management System with freeCodeCamp-Style Coding Challenges.  
-  [`Repo`](https://github.com/EE-IT-B-batch1/WebEDX) <!--• [`Live`](https://your-taskapp-demo.vercel.app)-->
+## Featured projects
 
----
-<!--
-## 📈 GitHub Stats
+### [Terminal Paradox](https://github.com/Nithesh7718/THE-TERMINAL-PARADOX)
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Nithesh7718&show_icons=true&theme=radical&hide_border=true&count_private=true"
-    alt="Nithesh's GitHub Stats"
-  />
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com?user=Nithesh7718&theme=radical&hide_border=true"
-    alt="GitHub Streak Stats"
-  />
-</p>
+A full-stack coding competition platform with authentication, role-based access, and API integrations.
 
-> If streak stats don’t load immediately, refresh your profile after a few minutes. [6]
--->
----
+### [WebEdx](https://github.com/EE-IT-B-batch1/WebEDX)
 
-## 🏆 Highlights
+A MERN-based learning management system featuring interactive, freeCodeCamp-style coding challenges.
 
-- Solid **DSA** practice via **LeetCode** and **HackerRank**, with a focus on arrays, strings, and trees.
-- Comfortable designing **RESTful APIs**, modeling data in **MySQL/MongoDB**, and building **responsive UIs**.
-- Strong debugging and problem‑solving habits from **Core Java** and **C** background.
+## GitHub activity
+
+<div align="center">
+
+![Nithesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nithesh7718&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nithesh7718&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+## Let's connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nithesh%20B.%20S.-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nithesh-b-s)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/ygM6Av1Cro/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/bsnithesh7718)
 
 ---
 
-## 📬 Let’s Connect
+<div align="center">
 
-- **LinkedIn**: [linkedin.com/in/nithesh-b-s](https://www.linkedin.com/in/nithesh-b-s)  
-- **GitHub**: [github.com/Nithesh7718](https://github.com/Nithesh7718)  
-- **LeetCode**: [leetcode.com/u/ygM6Av1Cro/](https://leetcode.com/u/ygM6Av1Cro/)  
-- **HackerRank**: [hackerrank.com/profile/bsnithesh7718](https://www.hackerrank.com/profile/bsnithesh7718)
+Thanks for visiting my profile! ⭐
 
----
-
-<p align="center" style="opacity:0.7; font-size:0.9em;">
-  Thanks for visiting my profile! 🙌
-</p>
-<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient&section=footer" width="100%" />
+</div>
