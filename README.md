@@ -9,31 +9,36 @@
 [![GitHub followers](https://img.shields.io/github/followers/Nithesh7718?label=Followers&style=for-the-badge&logo=github)](https://github.com/Nithesh7718)
 [![Profile views](https://komarev.com/ghpvc/?username=Nithesh7718&style=for-the-badge&color=blueviolet)](https://github.com/Nithesh7718)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nithesh-b-s)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Solve-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Nithesh7718/)
 
 </div>
 
 ---
 
-## About me
+## 👨‍💻 About me
+
+I’m a full-stack developer who enjoys designing, building, and improving practical web applications. My main focus is the **MERN stack**, supported by strong foundations in **Java, C, SQL, and data structures**.
 
 - 🔭 Building full-stack applications with **MongoDB, Express, React, and Node.js**.
-- 🧠 Strengthening my foundations in **DSA, Core Java, C, and SQL**.
-- 🏗️ Learning more about **system design, API architecture, and performance**.
+- 🧠 Practicing **DSA** through LeetCode and HackerRank.
+- 🏗️ Exploring **system design, REST API architecture, authentication, and performance**.
+- 🧩 Interested in writing maintainable code and creating simple user experiences.
 - 🎯 Open to internships and full-time opportunities in software and full-stack development.
 
-## My workflow
+## 🚀 How I build
 
-**Plan → Design → Develop → Test → Maintain**
+**Plan → Design → Develop → Test → Deploy → Maintain**
 
-I enjoy turning ideas into practical products: understanding the problem, designing a clean solution, developing it iteratively, and maintaining it for long-term reliability.
+I start by understanding the problem and user needs, then design a clear solution, develop it in small iterations, test the important paths, and continuously improve reliability and performance.
 
-## Tech stack
+## 🛠️ Tech stack
 
 ### Languages
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Frontend
 
@@ -48,37 +53,45 @@ I enjoy turning ideas into practical products: understanding the problem, design
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Tools
+### Tools and platforms
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
-## Featured projects
+## 📌 Featured projects
 
 ### [Terminal Paradox](https://github.com/Nithesh7718/THE-TERMINAL-PARADOX)
 
 A full-stack coding competition platform with authentication, role-based access, and API integrations.
 
+![MERN](https://img.shields.io/badge/Stack-MERN-47A248?style=flat-square)
+![Authentication](https://img.shields.io/badge/Focus-Authentication-6f42c1?style=flat-square)
+
 ### [WebEdx](https://github.com/EE-IT-B-batch1/WebEDX)
 
 A MERN-based learning management system featuring interactive, freeCodeCamp-style coding challenges.
 
-## GitHub activity
+![MERN](https://img.shields.io/badge/Stack-MERN-47A248?style=flat-square)
+![Education](https://img.shields.io/badge/Focus-E--Learning-0A66C2?style=flat-square)
+
+## 📊 GitHub activity
 
 <div align="center">
 
 ![Nithesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nithesh7718&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nithesh7718&layout=compact&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nithesh7718&layout=compact&theme=tokyonight&theme=tokyonight&hide_border=true)
 
 </div>
 
-## Let's connect
+## 🤝 Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nithesh%20B.%20S.-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nithesh-b-s)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/ygM6Av1Cro/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/bsnithesh7718)
+[![GitHub](https://img.shields.io/badge/GitHub-Nithesh7718-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Nithesh7718)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Nithesh7718-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Nithesh7718/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-bsnithesh7718-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/bsnithesh7718)
 
 ---
 
