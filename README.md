@@ -82,7 +82,7 @@ A MERN-based learning management system featuring interactive, freeCodeCamp-styl
 
 ![Nithesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nithesh7718&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nithesh7718&layout=compact&theme=tokyonight&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nithesh7718&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
