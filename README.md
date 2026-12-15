@@ -17,21 +17,39 @@
 
 ## 👨‍💻 About me
 
-I’m a full-stack developer who enjoys designing, building, and improving practical web applications. My main focus is the **MERN stack**, supported by strong foundations in **Java, C, SQL, and data structures**.
+I’m a full-stack developer who enjoys turning ideas into useful, reliable web applications. My primary focus is the **MERN stack**, supported by foundations in **Java, C, SQL, and data structures**.
 
 - 🔭 Building full-stack applications with **MongoDB, Express, React, and Node.js**.
 - 🧠 Practicing **DSA** through LeetCode and HackerRank.
-- 🏗️ Exploring **system design, REST API architecture, authentication, and performance**.
-- 🧩 Interested in writing maintainable code and creating simple user experiences.
+- 🏗️ Exploring **system design, REST APIs, authentication, and performance**.
+- 🧩 Focused on readable code, responsive interfaces, and maintainable solutions.
 - 🎯 Open to internships and full-time opportunities in software and full-stack development.
 
-## 🚀 How I build
+## 🚀 My development approach
 
 **Plan → Design → Develop → Test → Deploy → Maintain**
 
-I start by understanding the problem and user needs, then design a clear solution, develop it in small iterations, test the important paths, and continuously improve reliability and performance.
+I begin by understanding the problem and user needs, design a practical solution, build it iteratively, test the important paths, and continuously improve reliability and performance.
 
-## 🛠️ Tech stack
+## 📌 Featured projects
+
+### [Terminal Paradox](https://github.com/Nithesh7718/THE-TERMINAL-PARADOX)
+
+A full-stack coding competition platform with authentication, role-based access, and API integrations.
+
+![MERN](https://img.shields.io/badge/Stack-MERN-47A248?style=flat-square)
+![Authentication](https://img.shields.io/badge/Focus-Authentication-6f42c1?style=flat-square)
+![API](https://img.shields.io/badge/Focus-API%20Integration-0A66C2?style=flat-square)
+
+### [WebEdx](https://github.com/EE-IT-B-batch1/WebEDX)
+
+A MERN-based learning management system featuring interactive, freeCodeCamp-style coding challenges.
+
+![MERN](https://img.shields.io/badge/Stack-MERN-47A248?style=flat-square)
+![Education](https://img.shields.io/badge/Focus-E--Learning-0A66C2?style=flat-square)
+![Coding](https://img.shields.io/badge/Focus-Coding%20Challenges-F7DF1E?style=flat-square)
+
+## 🛠️ Technology stack
 
 ### Languages
 
@@ -60,22 +78,6 @@ I start by understanding the problem and user needs, then design a clear solutio
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
-## 📌 Featured projects
-
-### [Terminal Paradox](https://github.com/Nithesh7718/THE-TERMINAL-PARADOX)
-
-A full-stack coding competition platform with authentication, role-based access, and API integrations.
-
-![MERN](https://img.shields.io/badge/Stack-MERN-47A248?style=flat-square)
-![Authentication](https://img.shields.io/badge/Focus-Authentication-6f42c1?style=flat-square)
-
-### [WebEdx](https://github.com/EE-IT-B-batch1/WebEDX)
-
-A MERN-based learning management system featuring interactive, freeCodeCamp-style coding challenges.
-
-![MERN](https://img.shields.io/badge/Stack-MERN-47A248?style=flat-square)
-![Education](https://img.shields.io/badge/Focus-E--Learning-0A66C2?style=flat-square)
-
 ## 📊 GitHub activity
 
 <div align="center">
@@ -83,6 +85,18 @@ A MERN-based learning management system featuring interactive, freeCodeCamp-styl
 ![Nithesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nithesh7718&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nithesh7718&layout=compact&theme=tokyonight&hide_border=true)
+
+![Nithesh's GitHub streak](https://streak-stats.demolab.com?user=Nithesh7718&theme=tokyonight&hide_border=true)
+
+</div>
+
+## 🧩 Problem solving
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Nithesh7718/">
+  <img src="https://leetcard.jacoblin.cool/Nithesh7718?theme=dark&font=JetBrains%20Mono&border=0&radius=10" alt="Nithesh's LeetCode statistics" />
+</a>
 
 </div>
 
